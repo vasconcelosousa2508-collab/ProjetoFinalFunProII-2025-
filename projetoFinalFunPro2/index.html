@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="tarefas.css">
+</head>
+<body>
+    <div id="geral">
+  <aside id="coluna-adicionar">
+    <div id="secao-principal">
+      <h1>Minhas Tarefas</h1>
+      <div id="input-container">
+        <input type="text" id="taskInput" placeholder="Digite uma tarefa..."><br>
+        <button id="btnAdicionar">Adicionar</button>
+      </div>
+    </div>
+
+    <div id="area-busca">
+      <div id="buscador">
+        <button id="btnBusca">🔍︎</button>
+        <input type="text" id="inputBusca" placeholder="Buscar...">
+        <button id="limparInput">Limpar</button>
+      </div>
+      <div id="contadorBusca"><span id="resultados"></span></div>
+    </div>
+  </aside>
+
+  <section id="coluna-lista">
+    <div id="filtros">
+      <button class="btnFiltro active" data-filter="todas">Todas</button>
+      <button class="btnFiltro" data-filter="ativas">Ativas</button>
+      <button class="btnFiltro" data-filter="concluidas">Concluídas</button>
+    </div>
+
+    <div id="contador-geral">
+      <span id="countTotal" class="count-item">Total: 0</span>
+      <span id="countAtivas" class="count-item">Ativas: 0</span>
+      <span id="countConcluidas" class="count-item">Concluídas: 0</span>
+    </div>
+
+    <ul id="taskList"></ul>
+  </section>
+  
+  <script src="tarefas.js"></script>
+
+  <section id="coluna-extra"></section>
+</div>
+</body>
+</html>

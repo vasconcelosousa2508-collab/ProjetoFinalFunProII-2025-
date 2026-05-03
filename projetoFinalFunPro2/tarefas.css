@@ -1,0 +1,174 @@
+/* --- LAYOUT GERAL --- */
+#geral {
+  display: flex;
+  gap: 50px;
+  margin: 30px auto;
+  padding: 5px 0 0 50px;
+  font-family: Arial, sans-serif;
+}
+
+#coluna-adicionar {
+  flex: 1;
+  position: sticky;
+  top: 40px;
+  height: fit-content;
+}
+
+#coluna-lista {
+  flex: 3;
+  padding: 15px;
+}
+
+#coluna-extra {
+  flex: 2;
+}
+
+/* --- ELEMENTOS DE TEXTO --- */
+h1 {
+  margin-right: 20px;
+}
+
+#contador-geral,
+#contadorBusca,
+#resultados {
+  color: gray;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  margin: 15px 0 40px 1px;
+}
+
+#resultados {
+  display: grid;
+  place-items: center;
+}
+
+.count-item {
+  margin-right: 18px;
+}
+
+/* --- COMPONENTES PRINCIPAIS --- */
+#secao-principal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: blue;
+  color: white;
+  border: 2px solid blue;
+  border-radius: 20px;
+  padding: 20px 30px;
+  font-size: 20px;
+}
+
+#area-busca {
+  margin: 20px 0;
+}
+
+/* --- FORMULÁRIOS E INPUTS --- */
+#taskInput,
+#inputBusca {
+  border: 2px solid blue;
+  border-radius: 8px;
+  padding: 10px 26px;
+  outline: none;
+}
+
+#inputBusca {
+  border-color: gray;
+  border-radius: 20px;
+  padding: 10px 110px 10px 20px;
+  transition: all 0.3s;
+  margin-right: 5px;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* --- BOTÕES E AÇÕES --- */
+button,
+.btnFiltro {
+  cursor: pointer;
+  transition: all 0.2s;
+  background: none;
+  border: none;
+  color: gray;
+  border-bottom: 2px solid transparent;
+}
+
+.btnFiltro {
+  font-size: 16px;
+}
+
+#btnAdicionar {
+  background-color: white;
+  color: blue;
+  border: 2px solid blue;
+  border-radius: 20px;
+  padding: 8px 84px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn-remove {
+  background: white;
+  color: #ff4d4d;
+  border: 2px solid white;
+  border-radius: 20px;
+  padding: 0 5px;
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.btn-check {
+  background: white;
+  color: #28a745;
+  border: 2px solid white;
+  border-radius: 20px;
+  padding: 3px 6px;
+  margin: 10px 20px 10px 5px;
+  font-size: 17px;
+}
+
+#btnBusca {
+  background: gray;
+  color: white;
+  border: 1px solid gray;
+  border-radius: 20px;
+  padding: 6px 11px;
+  margin: 5px;
+  font-weight: bold;
+}
+
+#limparInput {
+  background: white;
+  color: gray;
+  border: 2px solid gray;
+  border-radius: 5px;
+  padding: 7px 13px;
+  font-weight: bold;
+}
+
+/* --- ESTADOS E VARIANTES --- */
+.active {
+  color: blue;
+  font-weight: bold;
+  border-bottom: 2px solid blue;
+}
+
+.ativo,
+.completed {
+  color: black;
+  border-radius: 50px;
+  padding: 1px 15px;
+  margin: 10px;
+}
+
+.ativo {
+  background: #ffed29;
+}
+
+.completed {
+  background: #89f336;
+}
